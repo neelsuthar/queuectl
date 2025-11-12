@@ -1,0 +1,1 @@
+{"id":"job1","command":"echo Hello from queuectl","max_retries":3}
