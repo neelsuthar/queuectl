@@ -156,9 +156,6 @@ Stores runtime configurations (like backoff base, retry limits).
 
 -----
 
-## 🧭 License
-
-MIT License © 2025 Neel Suthar
 
 ```
 ```
