@@ -146,7 +146,6 @@ Stores runtime configurations (like backoff base, retry limits).
 
   * MTech, NIT Rourkela
   * 📧 `224cs3019@nitrkl.ac.in`
-  * 💻 [GitHub Profile](https://www.google.com/search?q=https://github.com/neelsuthar) ---
 
 ## 🧪 Future Enhancements
 
